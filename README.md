@@ -4,7 +4,7 @@ A Progressive Web Application (PWA) built with React.js that demonstrates modern
 
 ### Live Project
 
-- **Link**: https://psaiprathap-fastor7-assignment.netlify.app/login
+- **Link**: https://psaiprathap-fastor7-assignment.netlify.app
 
 ## Features
 
