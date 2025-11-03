@@ -2,6 +2,10 @@
 
 A Progressive Web Application (PWA) built with React.js that demonstrates modern frontend development skills including authentication simulation, API integration, and PWA capabilities.
 
+### Live Project
+
+- **Link**: https://psaiprathap-fastor7-assignment.netlify.app/login
+
 ## Features
 
 ### Core Functionality
@@ -72,7 +76,7 @@ fastor-reactjs-assignment/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/PSaiPrathap/Fastor7-Reactjs-Assignment
    cd fastor-reactjs-assignment
    ```
 
