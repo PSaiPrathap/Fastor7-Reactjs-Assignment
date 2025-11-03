@@ -1,70 +1,145 @@
-# Getting Started with Create React App
+# Fastor ReactJS Assignment
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A Progressive Web Application (PWA) built with React.js that demonstrates modern frontend development skills including authentication simulation, API integration, and PWA capabilities.
+
+## Features
+
+### Core Functionality
+- **Two-Step Authentication Flow**: Mobile number input followed by OTP verification (hardcoded OTP: 123456)
+- **Restaurant Discovery**: Browse and explore nearby restaurants with detailed information
+- **Image Sharing**: Share restaurant images using the Web Share API with robust fallback support
+- **Responsive Design**: Fully responsive UI that works on all device sizes
+- **PWA Ready**: Installable as a Progressive Web App
+
+### Technical Highlights
+- **React Hooks**: Modern React development with useState, useEffect, and useContext
+- **Routing**: Client-side routing with react-router-dom
+- **API Integration**: Mock API service with simulated network delays
+- **Canvas API**: HTML5 Canvas for image manipulation (superimposed logo functionality)
+- **Web Share API**: Native sharing capabilities with comprehensive fallbacks
+- **Clean Architecture**: Well-organized component structure and separation of concerns
+
+## Technology Stack
+
+- **Frontend Framework**: React.js (v19.2.0)
+- **Routing**: react-router-dom
+- **Styling**: Pure CSS (responsive design)
+- **Build Tool**: Create React App
+- **Package Manager**: npm
+
+## Project Structure
+
+```
+fastor-reactjs-assignment/
+├── public/
+│   ├── fastor-logo.png          # Logo for image superimposing
+│   ├── index.html              # Main HTML template
+│   └── manifest.json           # PWA manifest
+├── src/
+│   ├── api/
+│   │   ├── apiService.js       # API service functions
+│   │   └── mockData.js         # Mock restaurant data
+│   ├── components/
+│   │   ├── Header.js           # Page headers
+│   │   ├── NavigationHeader.js # Main navigation
+│   │   ├── RestaurantCard.js   # Restaurant card component
+│   │   ├── InputField.js       # Reusable input component
+│   │   └── Footer.js           # Site footer
+│   ├── context/
+│   │   └── AuthContext.js      # Authentication context
+│   ├── pages/
+│   │   ├── Login.js            # Mobile number input
+│   │   ├── Otp.js              # OTP verification
+│   │   ├── RestaurantList.js   # Restaurant listing
+│   │   ├── RestaurantDetail.js # Restaurant details & sharing
+│   │   ├── About.js            # About page
+│   │   ├── Contact.js          # Contact page
+│   │   └── Help.js             # Help/FAQ page
+│   ├── App.js                  # Main app component
+│   ├── App.css                 # Global styles
+│   └── index.js                # App entry point
+├── package.json
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v16 or higher)
+- npm (comes with Node.js)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd fastor-reactjs-assignment
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+4. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## Usage
+
+### Authentication Flow
+1. **Login**: Enter a 10-digit mobile number
+2. **OTP Verification**: Enter the hardcoded OTP `123456`
+3. **Access**: Navigate through the restaurant discovery features
+
+### Restaurant Discovery
+1. **Browse**: View the list of nearby restaurants
+2. **Details**: Click on any restaurant to see detailed information
+3. **Share**: Use the "Share Image" button to share restaurant images
+
+### PWA Installation
+- The app can be installed as a PWA on supported devices
+- Look for the "Add to Home Screen" option in your browser
 
 ## Available Scripts
 
-In the project directory, you can run:
+- `npm start` - Runs the app in development mode
+- `npm run build` - Builds the app for production
+- `npm test` - Launches the test runner
+- `npm run eject` - Ejects from Create React App (irreversible)
 
-### `npm start`
+## Key Features Demonstration
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Authentication Simulation
+- Two-step verification process
+- Local storage for session management
+- Protected routes
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### API Integration
+- Mock REST API with realistic data
+- Simulated network delays
+- Error handling and loading states
 
-### `npm test`
+### Image Manipulation & Sharing
+- HTML5 Canvas API for image processing
+- Web Share API with comprehensive fallbacks
+- Cross-browser compatibility
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Responsive Design
+- Mobile-first approach
+- Flexible grid layouts
+- Touch-friendly interactions
 
-### `npm run build`
+## Acknowledgments
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Built with Create React App
+- Restaurant data and images sourced from placeholder services
+- Icons and UI elements designed for demonstration purposes
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Note**: This is a demonstration project showcasing React.js and PWA capabilities. The authentication is simulated and the restaurant data is mocked for development purposes.
